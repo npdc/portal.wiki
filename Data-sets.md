@@ -1,8 +1,10 @@
+## Data set description format
 Data sets are described using the GCMD dif format.
 
+## Identifiers
 The main identifier in the database is the numeric data set id with the data set version. For external use an uuid is generated which is also used in the canonical url of a page. So an uuid points to a specific version of a data set (or project or publication)
 
-## Getting data set descriptions in different formats
+## Retrieving data set descriptions in different formats
 ### HTML
 The main data set page is retrieved either using {domain}/dataset/{dataset_id}[/{version}] or using {domain}/{uuid}
 
