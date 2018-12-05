@@ -1,5 +1,13 @@
 Data sets are described using the GCMD dif format.
 
-The main identifier in the database is the numeric data set id with the data set version. For external use an uuid is generated which is also used in the canonical url of a page.
+The main identifier in the database is the numeric data set id with the data set version. For external use an uuid is generated which is also used in the canonical url of a page. So an uuid points to a specific version of a data set (or project or publication)
 
-Data set descriptions are available in html and also contain a description in json-ld format. Data set descriptions can also be exported in dif format. The dif version can be retrieved by adding '.xml' to the url of the data set description page.
+## Getting data set descriptions in different formats
+### HTML
+The main data set page is retrieved either using {domain}/dataset/{dataset_id}[/{version}] or using {domain}/{uuid}
+
+### JSON-LD
+The json-ld data set description is embedded in the html version. This allows crawlers to easily crawl the page and extract the structured data set description. This also allows the data set to show up in google data search.
+
+### GCMD DIF
+To get the data set description in the GCMD DIF format add .xml to url to the data set description. This gives the GCMD DIF as an XML that can be directly pasted into docbuilder.
